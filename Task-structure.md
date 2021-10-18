@@ -1,2 +1,1 @@
-# Task structure
-
+* **id: task identifier.** Unique identifier, automatically the system will assign one to each task, this identifier will be necessary to search, edit, filter... ¿it have should prefix? (1 or cli-1). I am opening a issue for discuss about this.
